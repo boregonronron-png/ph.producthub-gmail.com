@@ -1362,3 +1362,39 @@ function handlePortalLogout() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
     lockPortalCatalog(true);
 }
+function clearCart() {
+    if (Object.keys(cart).length === 0) return;
+
+    const confirmed = confirm("Sigurado ka bang gusto mong i-clear lahat ng items sa Wholesale Order Cart?");
+    if (!confirmed) return;
+
+    cart = {};
+    saveCart();
+    updateCartUI();
+}
+
+function ensureClearCartButton() {
+    const totalCasesEl = document.getElementById('cartTotalCases');
+    if (!totalCasesEl || !totalCasesEl.parentElement) return;
+
+    const parentRow = totalCasesEl.parentElement;
+    parentRow.classList.add('flex', 'items-center', 'justify-between', 'gap-2');
+
+    if (!document.getElementById('clearCartBtn')) {
+        const btn = document.createElement('button');
+        btn.id = 'clearCartBtn';
+        btn.type = 'button';
+        btn.onclick = clearCart;
+        btn.className = 'inline-flex items-center gap-1 text-[11px] font-bold text-red-400 hover:text-red-300 bg-red-950/40 hover:bg-red-900/50 border border-red-500/30 px-2.5 py-1 rounded transition-colors';
+        btn.innerHTML = '<i class="fa-solid fa-trash-can"></i> Clear Cart';
+        parentRow.appendChild(btn);
+    }
+
+    const clearBtn = document.getElementById('clearCartBtn');
+    if (clearBtn) {
+        const isEmpty = Object.keys(cart).length === 0;
+        clearBtn.disabled = isEmpty;
+        clearBtn.classList.toggle('opacity-40', isEmpty);
+        clearBtn.classList.toggle('cursor-not-allowed', isEmpty);
+    }
+}
