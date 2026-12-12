@@ -60,11 +60,138 @@
 }
 
 .close-btn:hover {
-  color: #00ff66; /* Neon green accent */
+  color: #D2A669;
 }
 
 /* Animation Effect */
 @keyframes zoomIn {
   from { transform: scale(0.7); opacity: 0; }
   to { transform: scale(1); opacity: 1; }
+}
+
+/* ============================================================
+   STICKMAN WHOLESALE BOX INTRO & AUTH GATE ANIMATIONS
+   ============================================================ */
+#authGateOverlay {
+  background: radial-gradient(circle at center, #221d17 0%, #0F0E0D 75%);
+}
+
+@keyframes stickmanWalkIn {
+  0% {
+    transform: translateX(-140px);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  70% {
+    transform: translateX(6px);
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes stickmanStepBounce {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes legSwingLeft {
+  0%, 100% { transform: rotate(-18deg); }
+  50% { transform: rotate(18deg); }
+}
+
+@keyframes legSwingRight {
+  0%, 100% { transform: rotate(18deg); }
+  50% { transform: rotate(-18deg); }
+}
+
+@keyframes boxFlapLeftOpen {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(-115deg); }
+}
+
+@keyframes boxFlapRightOpen {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(115deg); }
+}
+
+@keyframes boxGoldGlowBurst {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) translateY(12px);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.1) translateY(-4px);
+  }
+  100% {
+    opacity: 0.9;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes loginCardReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes shakeError {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+.stickman-mover {
+  animation: stickmanWalkIn 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.stickman-bouncer {
+  animation: stickmanStepBounce 0.36s ease-in-out 3;
+}
+
+.stickman-leg-l {
+  transform-origin: 42px 86px;
+  animation: legSwingLeft 0.36s ease-in-out 3;
+}
+
+.stickman-leg-r {
+  transform-origin: 42px 86px;
+  animation: legSwingRight 0.36s ease-in-out 3;
+}
+
+.box-flap-left {
+  transform-origin: 76px 56px;
+  animation: boxFlapLeftOpen 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) 1.2s forwards;
+}
+
+.box-flap-right {
+  transform-origin: 128px 56px;
+  animation: boxFlapRightOpen 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) 1.2s forwards;
+}
+
+.box-light-beam {
+  opacity: 0;
+  transform-origin: 102px 58px;
+  animation: boxGoldGlowBurst 0.65s ease-out 1.35s forwards;
+}
+
+.login-card-enter {
+  animation: loginCardReveal 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.login-shake {
+  animation: shakeError 0.35s ease-in-out;
 }
