@@ -383,6 +383,7 @@ function updateCartUI() {
 
     const totalCasesEl = document.getElementById('cartTotalCases');
     if (totalCasesEl) totalCasesEl.innerText = totalCases + " Case(s)";
+    ensureClearCartButton();
 }
 
 // UI Drawer & Modal Controls
