@@ -30,11 +30,11 @@ const productsData = [
     { id: 20, name: "Samyang Buldak Rose", cat: "RAMEN", spec: "Packs / Case", price: null, img: "images/samyang-buldak-rose.jpg" },
     { id: 21, name: "Samyang Buldak Quattro Cheese", cat: "RAMEN", spec: "Packs / Case", price: null, img: "images/samyang-buldak-quattro-cheese.jpg" },
     { id: 22, name: "Cheese Ramen Spicy 111g", cat: "RAMEN", spec: "Boxes / Case", price: null, img: "images/cheese-ramen-spicy-111g.jpg" },
-  { id: 23, name: "Pho Story Noodles 67g", cat: "RAMEN", spec: "30 Cups / Case", price: null, img: "images/Pho Story Noodles 67g.jpg" },
+    { id: 23, name: "Pho Story Noodles 67g", cat: "RAMEN", spec: "30 Cups / Case", price: null, img: "images/Pho Story Noodles 67g.jpg" },
     { id: 24, name: "Chakhan Vermicelli 14kg", cat: "RAMEN", spec: "14kg Commercial Sack", price: null, img: "images/Chakhan Vermicelli 14kg.jpg", isReservation: true },
     { id: 25, name: "Nongbu Glass Noodle 500g", cat: "RAMEN", spec: "20 Packs / Case", price: null, img: "images/Nongbu Glass Noodle 500g.jpeg" },
     { id: 26, name: "Nongbu Glass Noodle 14kg", cat: "RAMEN", spec: "14kg Bulk Sack", price: null, img: "images/Nongbu Glass Noodle 14kg.jpg" },
-  { id: 27, name: "JINPUM Glass Noodles 10kg", cat: "RAMEN", spec: "10kg Bulk Sack", price: null, img: "images/jinpum-glass-noodles-10kg.jpg" },
+    { id: 27, name: "JINPUM Glass Noodles 10kg", cat: "RAMEN", spec: "10kg Bulk Sack", price: null, img: "images/jinpum-glass-noodles-10kg.jpg" },
     
     // --- CANNED & MEAT ---
     { id: 28, name: "Hansung Pork Luncheon Meat", cat: "MEAT", spec: "Cans / Case", price: null, img: "images/hansung-pork-luncheon-meat.jpg" },
@@ -51,26 +51,26 @@ const productsData = [
     { id: 37, name: "NamKwang Seaweed 9*8", cat: "SEAWEED", spec: "8 Packs / Case", price: null, img: "images/Namkwang 98.jpg" },
     { id: 38, name: "NamKwang Seaweed 16*6", cat: "SEAWEED", spec: "6 Packs / Case", price: null, img: "images/namkwang.jpg" },
     { id: 39, name: "NamKwang Kimbob Kim 10s", cat: "SEAWEED", spec: "100 Packs / Case", price: null, isReservation: true, image: "images/NamKwang-Kimbob-Kim-10s.jpg" },
-  { id: 40, name: "NamKwang Kimbob Kim 100s", cat: "SEAWEED", spec: "10 Packs / Case", price: null, img: "images/namkwang-kimbob-kim-100s.jpg" },
-   { id: 41, name: "Nongbu Kimbob Kim 10s", cat: "SEAWEED", spec: "100 Packs / Case", price: null, img: "images/nongbu-kimbob-kim-10s.webp" },
-  { id: 42, name: "Nongbu Kimbob Kim 100s", cat: "SEAWEED", spec: "10 Packs / Case", price: null, img: "images/nongbu-kimbob-kim-100s.webp" },
-   { id: 43, name: "Sura Laver Seaweeds 3*24", cat: "SEAWEED", spec: "24 Bundles / Case", price: null, img: "images/sura-laver-seaweeds-3-24.jpg" },
-  { id: 44, name: "Sura Laver Seaweeds 16*8", cat: "SEAWEED", spec: "8 Packs / Case", price: null, img: "images/sura-laver-seaweeds-16x8.webp" },
- { id: 45, name: "Kimjaban Seaweeds (Vegetable)", cat: "SEAWEED", spec: "30 Packs / Case", price: null, img: "images/kimjaban-seaweeds-vegetable.webp" },
-{ id: 46, name: "Kimjaban Seaweeds (Original)", cat: "SEAWEED", spec: "30 Packs / Case", price: null, img: "images/kimjaban-seaweeds-original.webp" },
-  { id: 47, name: "Kimjaban Seaweeds (Seafood)", cat: "SEAWEED", spec: "30 Packs / Case", price: null, img: "images/kimjaban-seaweeds-seafood.webp" },
-  { id: 48, name: "Kimbap Laver Seaweeds 10s", cat: "SEAWEED", spec: "100 Packs / Case", price: null, img: "images/kimbap-laver-seaweeds-10s.webp" },
-  { id: 49, name: "Kimbap Laver Seaweeds 100s", cat: "SEAWEED", spec: "10 Packs / Case", price: null, img: "images/kimbap-laver-seaweeds-100s.webp" },
-  { id: 50, name: "Boryeong Seaweeds 3*24", cat: "SEAWEED", spec: "24 Bundles / Case", price: null, img: "images/boryeong-seaweeds-3-24.jpg" },
-  { id: 51, name: "Boryeong Seaweeds 16*8", cat: "SEAWEED", spec: "8 Packs / Case", price: null, img: "images/boryeong-seaweeds-16x8.webp" },
- { id: 52, name: "Boryeong Extra Olive Seaweeds 3*24", cat: "SEAWEED", spec: "24 Bundles / Case", price: null, img: "images/boryeong-extra-olive-seaweeds-3x24.webp" },
-   { id: 53, name: "Boryeong Extra Olive Seaweeds 16*6", cat: "SEAWEED", spec: "6 Packs / Case", price: null, img: "images/boryeong-extra-olive-seaweeds-16x6.webp" },
-   { id: 54, name: "Sigolkim Seaweeds Original 3*24", cat: "SEAWEED", spec: "24 Bundles / Case", price: null, img: "images/sigolkim-seaweeds-original-3x24.webp" },
-   { id: 55, name: "Sigolkim Seaweeds Original 9*12", cat: "SEAWEED", spec: "12 Packs / Case", price: null, img: "images/sigolkim-seaweeds-original-9x12.webp" },
-  { id: 56, name: "Sigolkim Seaweeds Original 16*12", cat: "SEAWEED", spec: "12 Packs / Case", price: null, img: "images/sigolkim-seaweeds-original-16x12.png" },
-  { id: 57, name: "Sigolkim Seaweeds with Sesame Oil 3*24", cat: "SEAWEED", spec: "24 Bundles / Case", price: null, img: "images/sigolkim-seaweeds-sesame-oil-3-24.jpg" },
-{ id: 58, name: "Sigolkim Seaweeds with Sesame Oil 9*12", cat: "SEAWEED", spec: "12 Packs / Case", price: null, img: "images/sigolkim-seaweeds-with-sesame-oil-9x12.webp" },
-{ id: 59, name: "Sigolkim Seaweeds with Sesame Oil 16*12", cat: "SEAWEED", spec: "12 Packs / Case", price: null, img: "images/sigolkim-seaweeds-with-sesame-oil-16x12.webp" },
+    { id: 40, name: "NamKwang Kimbob Kim 100s", cat: "SEAWEED", spec: "10 Packs / Case", price: null, img: "images/namkwang-kimbob-kim-100s.jpg" },
+    { id: 41, name: "Nongbu Kimbob Kim 10s", cat: "SEAWEED", spec: "100 Packs / Case", price: null, img: "images/nongbu-kimbob-kim-10s.webp" },
+    { id: 42, name: "Nongbu Kimbob Kim 100s", cat: "SEAWEED", spec: "10 Packs / Case", price: null, img: "images/nongbu-kimbob-kim-100s.webp" },
+    { id: 43, name: "Sura Laver Seaweeds 3*24", cat: "SEAWEED", spec: "24 Bundles / Case", price: null, img: "images/sura-laver-seaweeds-3-24.jpg" },
+    { id: 44, name: "Sura Laver Seaweeds 16*8", cat: "SEAWEED", spec: "8 Packs / Case", price: null, img: "images/sura-laver-seaweeds-16x8.webp" },
+    { id: 45, name: "Kimjaban Seaweeds (Vegetable)", cat: "SEAWEED", spec: "30 Packs / Case", price: null, img: "images/kimjaban-seaweeds-vegetable.webp" },
+    { id: 46, name: "Kimjaban Seaweeds (Original)", cat: "SEAWEED", spec: "30 Packs / Case", price: null, img: "images/kimjaban-seaweeds-original.webp" },
+    { id: 47, name: "Kimjaban Seaweeds (Seafood)", cat: "SEAWEED", spec: "30 Packs / Case", price: null, img: "images/kimjaban-seaweeds-seafood.webp" },
+    { id: 48, name: "Kimbap Laver Seaweeds 10s", cat: "SEAWEED", spec: "100 Packs / Case", price: null, img: "images/kimbap-laver-seaweeds-10s.webp" },
+    { id: 49, name: "Kimbap Laver Seaweeds 100s", cat: "SEAWEED", spec: "10 Packs / Case", price: null, img: "images/kimbap-laver-seaweeds-100s.webp" },
+    { id: 50, name: "Boryeong Seaweeds 3*24", cat: "SEAWEED", spec: "24 Bundles / Case", price: null, img: "images/boryeong-seaweeds-3-24.jpg" },
+    { id: 51, name: "Boryeong Seaweeds 16*8", cat: "SEAWEED", spec: "8 Packs / Case", price: null, img: "images/boryeong-seaweeds-16x8.webp" },
+    { id: 52, name: "Boryeong Extra Olive Seaweeds 3*24", cat: "SEAWEED", spec: "24 Bundles / Case", price: null, img: "images/boryeong-extra-olive-seaweeds-3x24.webp" },
+    { id: 53, name: "Boryeong Extra Olive Seaweeds 16*6", cat: "SEAWEED", spec: "6 Packs / Case", price: null, img: "images/boryeong-extra-olive-seaweeds-16x6.webp" },
+    { id: 54, name: "Sigolkim Seaweeds Original 3*24", cat: "SEAWEED", spec: "24 Bundles / Case", price: null, img: "images/sigolkim-seaweeds-original-3x24.webp" },
+    { id: 55, name: "Sigolkim Seaweeds Original 9*12", cat: "SEAWEED", spec: "12 Packs / Case", price: null, img: "images/sigolkim-seaweeds-original-9x12.webp" },
+    { id: 56, name: "Sigolkim Seaweeds Original 16*12", cat: "SEAWEED", spec: "12 Packs / Case", price: null, img: "images/sigolkim-seaweeds-original-16x12.png" },
+    { id: 57, name: "Sigolkim Seaweeds with Sesame Oil 3*24", cat: "SEAWEED", spec: "24 Bundles / Case", price: null, img: "images/sigolkim-seaweeds-sesame-oil-3-24.jpg" },
+    { id: 58, name: "Sigolkim Seaweeds with Sesame Oil 9*12", cat: "SEAWEED", spec: "12 Packs / Case", price: null, img: "images/sigolkim-seaweeds-with-sesame-oil-9x12.webp" },
+    { id: 59, name: "Sigolkim Seaweeds with Sesame Oil 16*12", cat: "SEAWEED", spec: "12 Packs / Case", price: null, img: "images/sigolkim-seaweeds-with-sesame-oil-16x12.webp" },
 
     // --- BEVERAGES & MILK ---
     { id: 60, name: "Binggrae Banana Milk", cat: "DRINKS", spec: "24 x 200ml / Case", price: null, img: "images/binggrae-banana..jpg" },
@@ -81,8 +81,8 @@ const productsData = [
     { id: 65, name: "Binggrae Strawberry Light Milk", cat: "DRINKS", spec: "24 Packs / Case", price: null, isReservation: true, image: "images/binggrae-strawberry-light-milk.jpg" },
     { id: 66, name: "Binggrae Taro Milk", cat: "DRINKS", spec: "24 Packs / Case", price: null, img: "images/binggrae taro.jpg" },
     { id: 67, name: "Binggrae Vanilla Milk", cat: "DRINKS", spec: "24 Packs / Case", price: null, img: "images/binggrae vanilla.jpg" },
-   { id: 68, name: "Café Bene Peach / 190 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, img: "images/cafe-bene-peach-190ml.webp" },
-   { id: 69, name: "Café Bene Blue Lemon / 190 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, img: "images/cafe-bene-blue-lemon-190ml.webp" },
+    { id: 68, name: "Café Bene Peach / 190 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, img: "images/cafe-bene-peach-190ml.webp" },
+    { id: 69, name: "Café Bene Blue Lemon / 190 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, img: "images/cafe-bene-blue-lemon-190ml.webp" },
     { id: 70, name: "Café Bene Green Grape / 190 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, image: "images/caffe-bene-green-grape-ade.jpg" },
     { id: 71, name: "Café Bene Watermelon / 190 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, image: "images/caffe-bene-watermelon.jpg" },
     { id: 72, name: "Café Bene Honey Grapefruit / 190 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, image: "images/caffe-bene-honey-grapefruit.jpg" },
@@ -91,98 +91,98 @@ const productsData = [
     { id: 75, name: "Café Bene Vanilla Americano / 190 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, image: "images/caffe-bene-vanilla-americano.jpg" },
     { id: 76, name: "Café Bene Hazelnut / 190 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, image: "images/caffe-bene-hazelnut.jpg" },
     { id: 77, name: "Café Bene Caramel Macchiato / 190 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, image: "images/cafe-bene-caramel-macchiato.jpg" },
-  { id: 78, name: "Café Bene Americano / 190 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, img: "images/cafe-bene-americano-190ml.webp" },
-   { id: 79, name: "Ice Talk A1 Peach / 230 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, img: "images/ice-talk-a1-peach-230ml.webp" },
+    { id: 78, name: "Café Bene Americano / 190 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, img: "images/cafe-bene-americano-190ml.webp" },
+    { id: 79, name: "Ice Talk A1 Peach / 230 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, img: "images/ice-talk-a1-peach-230ml.webp" },
     { id: 80, name: "Ice Talk A2 Blue Lemon / 230 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, image: "images/Ice-Talk-A2-Blue-Lemon.jpg" },
     { id: 81, name: "Ice Talk A3 Blueberry / 230 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, image: "images/Ice-Talk-A3-Blueberry.jpg" },
     { id: 82, name: "Ice Talk A4 Pomegranate / 230 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, image: "images/ice-talk-a4-pomegranate-230ml.png (2).png" },
-{ id: 83, name: "Ice Talk A5 Kiwi / 230 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, img: "images/ice-talk-a5-kiwi-230ml.webp" },
-  { id: 84, name: "Ice Talk A7 Passion Mango / 230 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, img: "images/ice-talk-a7-passion-mango-230ml.webp" },
-    { id: 85, name: "Ice Talk A9 Watermelon / 230 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, image: "images/ice-talk-a9-watermelon-230ml.png.png" },
-  { id: 86, name: "Ice Talk A10 Greengrape / 230 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, img: "images/ice-talk-a10-greengrape-230ml.webp" },
+    { id: 83, name: "Ice Talk A5 Kiwi / 230 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, img: "images/ice-talk-a5-kiwi-230ml.webp" },
+    { id: 84, name: "Ice Talk A7 Passion Mango / 230 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, img: "images/ice-talk-a7-passion-mango-230ml.webp" },
+    { id: 85, name: "Ice Talk A9 Watermelon / 230 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, img: "images/ice-talk-a9-watermelon-230ml.png.png" },
+    { id: 86, name: "Ice Talk A10 Greengrape / 230 ML", cat: "DRINKS", spec: "30 Pouches / Case", price: null, isReservation: true, img: "images/ice-talk-a10-greengrape-230ml.webp" },
     { id: 87, name: "Welchs Grape / 355 ML", cat: "DRINKS", spec: "24 Cans / Case", price: null, img: "images/Welchs Grape.jpg" },
- { id: 88, name: "Welchs Grape Zero / 355 ML", cat: "DRINKS", spec: "24 Cans / Case", price: null, img: "images/welchs-grape-zero-355ml.webp" },
+    { id: 88, name: "Welchs Grape Zero / 355 ML", cat: "DRINKS", spec: "24 Cans / Case", price: null, img: "images/welchs-grape-zero-355ml.webp" },
     { id: 89, name: "Welchs White Grape / 355 ML", cat: "DRINKS", spec: "24 Cans / Case", price: null, img: "images/welchs-white-grape-355ml.webp" },
     { id: 90, name: "Welchs Apple Mango / 355 ML", cat: "DRINKS", spec: "24 Cans / Case", price: null, img: "images/Welchs Apple Mango.jpg" },
- { id: 91, name: "Welchs Orange Zero / 355 ML", cat: "DRINKS", spec: "24 Cans / Case", price: null, img: "images/welchs-orange-zero-355ml.webp" },
+    { id: 91, name: "Welchs Orange Zero / 355 ML", cat: "DRINKS", spec: "24 Cans / Case", price: null, img: "images/welchs-orange-zero-355ml.webp" },
     { id: 92, name: "Welchs Shinemuscat Zero / 355 ML", cat: "DRINKS", spec: "24 Cans / Case", price: null, img: "images/Welchs Shinemuscat Zero.jpg" },
     { id: 93, name: "Lets Be Mild / 175 ML", cat: "DRINKS", spec: "30 Cans / Case", price: null, isReservation: true, image: "images/lets-be-mild.jpg" },
     { id: 94, name: "Lets Be Mocha / 175 ML", cat: "DRINKS", spec: "30 Cans / Case", price: null, isReservation: true, image: "images/lets-be-mocha.jpg" },
 
     // --- MAXIM COFFEE ---
-  { id: 95, name: "Maxim Mocha Gold 20T", cat: "COFFEE", spec: "20 Boxes / Case", price: null, img: "images/maxim-mocha-gold-20t.jpg" },
-   { id: 96, name: "Maxim Original 100T", cat: "COFFEE", spec: "8 Boxes / Case", price: null, img: "images/maxim-original-100t.jpg" },
-{ id: 97, name: "Maxim Mocha Gold 100T", cat: "COFFEE", spec: "8 Boxes / Case", price: null, img: "images/maxim-mocha-gold-100t.webp" },
- { id: 98, name: "Maxim White Gold 20T", cat: "COFFEE", spec: "20 Boxes / Case", price: null, img: "images/maxim-white-gold-20t.jpg" },
-   { id: 99, name: "Maxim White Gold 100T", cat: "COFFEE", spec: "8 Boxes / Case", price: null, img: "images/maxim-white-gold-100t.jpg" },
-  { id: 100, name: "Maxim Supreme Gold Coffee Mix 20T", cat: "COFFEE", spec: "20 Boxes / Case", price: null, img: "images/maxim-supreme-gold-coffee-mix-20t.webp" },
-  { id: 101, name: "Maxim Decaf Coffee 100T", cat: "COFFEE", spec: "8 Boxes / Case", price: null, img: "images/maxim-decaf-coffee-100t.webp" },
-   { id: 102, name: "Maxim Arabica 100T", cat: "COFFEE", spec: "8 Boxes / Case", price: null, img: "images/maxim-arabica-100t.webp" },
+    { id: 95, name: "Maxim Mocha Gold 20T", cat: "COFFEE", spec: "20 Boxes / Case", price: null, img: "images/maxim-mocha-gold-20t.jpg" },
+    { id: 96, name: "Maxim Original 100T", cat: "COFFEE", spec: "8 Boxes / Case", price: null, img: "images/maxim-original-100t.jpg" },
+    { id: 97, name: "Maxim Mocha Gold 100T", cat: "COFFEE", spec: "8 Boxes / Case", price: null, img: "images/maxim-mocha-gold-100t.webp" },
+    { id: 98, name: "Maxim White Gold 20T", cat: "COFFEE", spec: "20 Boxes / Case", price: null, img: "images/maxim-white-gold-20t.jpg" },
+    { id: 99, name: "Maxim White Gold 100T", cat: "COFFEE", spec: "8 Boxes / Case", price: null, img: "images/maxim-white-gold-100t.jpg" },
+    { id: 100, name: "Maxim Supreme Gold Coffee Mix 20T", cat: "COFFEE", spec: "20 Boxes / Case", price: null, img: "images/maxim-supreme-gold-coffee-mix-20t.webp" },
+    { id: 101, name: "Maxim Decaf Coffee 100T", cat: "COFFEE", spec: "8 Boxes / Case", price: null, img: "images/maxim-decaf-coffee-100t.webp" },
+    { id: 102, name: "Maxim Arabica 100T", cat: "COFFEE", spec: "8 Boxes / Case", price: null, img: "images/maxim-arabica-100t.webp" },
 
     // --- SOJU & ALCOHOL ---
-   { id: 103, name: "JINRO Soju 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-soju-360ml.webp" },
-  { id: 104, name: "JINRO Chamisul Fresh 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-chamisul-fresh-360ml-20.jpg" },
-  { id: 105, name: "JINRO Chamisul Original 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-chamisul-original-360ml.webp" },
-  { id: 106, name: "JINRO Grapefruit 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-grapefruit-360ml.webp" },
+    { id: 103, name: "JINRO Soju 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-soju-360ml.webp" },
+    { id: 104, name: "JINRO Chamisul Fresh 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-chamisul-fresh-360ml-20.jpg" },
+    { id: 105, name: "JINRO Chamisul Original 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-chamisul-original-360ml.webp" },
+    { id: 106, name: "JINRO Grapefruit 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-grapefruit-360ml.webp" },
     { id: 107, name: "Jinro Green Grape 360ml", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/JINRO Green Grape.jpg" },
-  { id: 108, name: "JINRO Strawberry 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-strawberry-360ml.webp" },
-  { id: 109, name: "JINRO Peach 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-peach-360ml.webp" },
+    { id: 108, name: "JINRO Strawberry 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-strawberry-360ml.webp" },
+    { id: 109, name: "JINRO Peach 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-peach-360ml.webp" },
     { id: 110, name: "Jinro Lemon Soju 360ml", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/JINRO Lemon.jpg" },
-  { id: 111, name: "ILPOOM JINRO Soju 25% 375ml*6", cat: "SOJU", spec: "6 Bottles / Case", price: null, img: "images/ilpoom-jinro-soju-25-375ml.webp" },
-  { id: 112, name: "JR Jinro Soju 24 700ml*12", cat: "SOJU", spec: "12 Bottles / Case", price: null, img: "images/jr-jinro-soju-24-700ml.webp" },
-{ id: 113, name: "JINRO Plum 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-plum-360ml.webp" },
+    { id: 111, name: "ILPOOM JINRO Soju 25% 375ml*6", cat: "SOJU", spec: "6 Bottles / Case", price: null, img: "images/ilpoom-jinro-soju-25-375ml.webp" },
+    { id: 112, name: "JR Jinro Soju 24 700ml*12", cat: "SOJU", spec: "12 Bottles / Case", price: null, img: "images/jr-jinro-soju-24-700ml.webp" },
+    { id: 113, name: "JINRO Plum 360ml*20", cat: "SOJU", spec: "20 Bottles / Case", price: null, img: "images/jinro-plum-360ml.webp" },
 
     // --- SAUCES & PANTRY ---
     // Nongbu Group
     { id: 114, name: "Nongbu Tteokbokki 1kg", cat: "SAUCE", spec: "10 Packs / Case", price: null, img: "images/nongbu-tteokbokki.jpg" },
-  { id: 115, name: "Nongbu Tteokbokki 500g", cat: "SAUCE", spec: "20 Packs / Case", price: null, img: "images/nongbu-tteokbokki-500g.jpg" },
-   { id: 116, name: "Nongbu Ssamjang 200g", cat: "SAUCE", spec: "30 Tubs / Case", price: null, img: "images/nongbu-ssamjang-200g.jpeg" },
+    { id: 115, name: "Nongbu Tteokbokki 500g", cat: "SAUCE", spec: "20 Packs / Case", price: null, img: "images/nongbu-tteokbokki-500g.jpg" },
+    { id: 116, name: "Nongbu Ssamjang 200g", cat: "SAUCE", spec: "30 Tubs / Case", price: null, img: "images/nongbu-ssamjang-200g.jpeg" },
     { id: 117, name: "Nongbu Ssamjang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, image: "images/Nongbu Ssamjang 14kg.jpg" },
-  { id: 118, name: "Nongbu Gochujang 200g", cat: "SAUCE", spec: "30 Tubs / Case", price: null, img: "images/nongbu-gochujang-200g.jpeg" },
+    { id: 118, name: "Nongbu Gochujang 200g", cat: "SAUCE", spec: "30 Tubs / Case", price: null, img: "images/nongbu-gochujang-200g.jpeg" },
     { id: 119, name: "Nongbu Gochujang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, image: "images/Nongbu Gochujang 14kg.jpg" },
     { id: 120, name: "Nongbu Chili Powder Green 1kg (Fine)", cat: "SAUCE", spec: "10 Packs / Case", price: null, img: "images/nongbu-chili-powder-green-1kg-fine.jpg" },
-  { id: 121, name: "NONGBU Fish Cake 200g", cat: "SAUCE", spec: "30 Packs / Case", price: null, img: "images/nongbu-fish-cake-200g.jpeg" },
-   { id: 122, name: "NONGBU Fish Cake 1kg", cat: "SAUCE", spec: "10 Packs / Case", price: null, img: "images/nongbu-fish-cake-1kg.jpeg" },
+    { id: 121, name: "NONGBU Fish Cake 200g", cat: "SAUCE", spec: "30 Packs / Case", price: null, img: "images/nongbu-fish-cake-200g.jpeg" },
+    { id: 122, name: "NONGBU Fish Cake 1kg", cat: "SAUCE", spec: "10 Packs / Case", price: null, img: "images/nongbu-fish-cake-1kg.jpeg" },
 
     // Sing Song Group
- { id: 123, name: "Sing Song Ssamjang 170g", cat: "SAUCE", spec: "30 Tubs / Case", price: null, img: "images/sing-song-ssamjang-170g.jpeg" },
+    { id: 123, name: "Sing Song Ssamjang 170g", cat: "SAUCE", spec: "30 Tubs / Case", price: null, img: "images/sing-song-ssamjang-170g.jpeg" },
     { id: 124, name: "Sing Song Ssamjang 500g", cat: "SAUCE", spec: "20 Tubs / Case", price: null, img: "images/singsong-ssamjang-500g.jpg" },
-  { id: 125, name: "Sing Song Ssamjang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, img: "images/sing-song-ssamjang-14kg.jpg" },
-{ id: 126, name: "Sing Song Gochujang 170g", cat: "SAUCE", spec: "30 Tubs / Case", price: null, img: "images/sing-song-gochujang-170g.webp" },
+    { id: 125, name: "Sing Song Ssamjang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, img: "images/sing-song-ssamjang-14kg.jpg" },
+    { id: 126, name: "Sing Song Gochujang 170g", cat: "SAUCE", spec: "30 Tubs / Case", price: null, img: "images/sing-song-gochujang-170g.webp" },
     { id: 127, name: "Sing Song Gochujang 500g", cat: "SAUCE", spec: "20 Tubs / Case", price: null, img: "images/singsong-gochujang-500g.jpg" },
-  { id: 128, name: "Sing Song Gochujang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, img: "images/sing-song-gochujang-14kg.webp" },
+    { id: 128, name: "Sing Song Gochujang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, img: "images/sing-song-gochujang-14kg.webp" },
 
     // Jinpum Group
-  { id: 129, name: "JINPUM Ssamjang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, img: "images/jinpum-ssamjang-14kg.webp" },
-  { id: 130, name: "JINPUM Gochujang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, img: "images/jinpum-gochujang-14kg.webp" },
-   { id: 131, name: "JINPUM Doenjang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, isReservation: true, img: "images/jinpum-doenjang-14kg.webp" },
-   { id: 132, name: "JINPUM Chili Powder 1kg (Fine)", cat: "SAUCE", spec: "10 Packs / Case", price: null, img: "images/jinpum-chili-powder-1kg-fine.webp" },
-  { id: 133, name: "JINPUM Chili Powder 1kg (Flakes)", cat: "SAUCE", spec: "10 Packs / Case", price: null, img: "images/jinpum-chili-powder-1kg-flakes.webp" },
- { id: 134, name: "JINPUM Fish Cake 1kg", cat: "SAUCE", spec: "10 Packs / Case", price: null, img: "images/jinpum-fish-cake-1kg.webp" },
+    { id: 129, name: "JINPUM Ssamjang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, img: "images/jinpum-ssamjang-14kg.webp" },
+    { id: 130, name: "JINPUM Gochujang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, img: "images/jinpum-gochujang-14kg.webp" },
+    { id: 131, name: "JINPUM Doenjang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, isReservation: true, img: "images/jinpum-doenjang-14kg.webp" },
+    { id: 132, name: "JINPUM Chili Powder 1kg (Fine)", cat: "SAUCE", spec: "10 Packs / Case", price: null, img: "images/jinpum-chili-powder-1kg-fine.webp" },
+    { id: 133, name: "JINPUM Chili Powder 1kg (Flakes)", cat: "SAUCE", spec: "10 Packs / Case", price: null, img: "images/jinpum-chili-powder-1kg-flakes.webp" },
+    { id: 134, name: "JINPUM Fish Cake 1kg", cat: "SAUCE", spec: "10 Packs / Case", price: null, img: "images/jinpum-fish-cake-1kg.webp" },
 
     // Chakhan Group
- { id: 135, name: "Chakhan Ssamjang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, img: "images/chakhan-ssamjang-14kg.webp" },
-  { id: 136, name: "Chakhan Gochujang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, img: "images/chakhan-gochujang-14kg.webp" },
+    { id: 135, name: "Chakhan Ssamjang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, img: "images/chakhan-ssamjang-14kg.webp" },
+    { id: 136, name: "Chakhan Gochujang 14kg", cat: "SAUCE", spec: "14kg Bulk Bucket", price: null, img: "images/chakhan-gochujang-14kg.webp" },
 
     // Other Pantry Items
     { id: 137, name: "Sliced Rice Cake 300g (Shelf-Stable)", cat: "SAUCE", spec: "30 Packs / Case", price: null, isReservation: true },
     { id: 138, name: "Baby Shark Topokki (Creamy Flavour)", cat: "SAUCE", spec: "24 Cups / Case", price: null, isReservation: true, image: "images/Baby Shark Topokki (Creamy Flavour).jpg" },
-  { id: 139, name: "Baby Shark Topokki (Sweet & Mild Spicy)", cat: "SAUCE", spec: "24 Cups / Case", price: null, isReservation: true, img: "images/baby-shark-topokki-sweet-mild-spicy.jpg" },
+    { id: 139, name: "Baby Shark Topokki (Sweet & Mild Spicy)", cat: "SAUCE", spec: "24 Cups / Case", price: null, isReservation: true, img: "images/baby-shark-topokki-sweet-mild-spicy.jpg" },
     { id: 140, name: "Sweet Corn 410g", cat: "SAUCE", spec: "24 Cans / Case", price: null },
     { id: 141, name: "Fruits Cocktail 850g", cat: "SAUCE", spec: "12 Cans / Case", price: null },
-  { id: 142, name: "Black Olive Slice 405g", cat: "SAUCE", spec: "24 Cans / Case", price: null, img: "images/black-olive-slice-405g.webp" },
+    { id: 142, name: "Black Olive Slice 405g", cat: "SAUCE", spec: "24 Cans / Case", price: null, img: "images/black-olive-slice-405g.webp" },
     { id: 143, name: "Vinegar 1.8L", cat: "SAUCE", spec: "6 Bottles / Case", price: null },
     { id: 144, name: "Roasted Sesame Oil (100%) 1.8L", cat: "SAUCE", spec: "6 Containers / Case", price: null },
-  { id: 145, name: "Taeyangcho Chili Powder 1kg (Flakes)", cat: "SAUCE", spec: "10 Packs / Case", price: null, img: "images/taeyangcho-chili-powder-1kg-flakes.webp" },
+    { id: 145, name: "Taeyangcho Chili Powder 1kg (Flakes)", cat: "SAUCE", spec: "10 Packs / Case", price: null, img: "images/taeyangcho-chili-powder-1kg-flakes.webp" },
     { id: 146, name: "Chili Powder (Fine) 1kg", cat: "SAUCE", spec: "10 Packs / Case", price: null },
     { id: 147, name: "Chili Powder (Coarse) 1kg", cat: "SAUCE", spec: "10 Packs / Case", price: null },
-   { id: 148, name: "Jin Kimchi 10kg", cat: "SAUCE", spec: "10kg Commercial Tub", price: null, img: "images/jin-kimchi-10kg.png" },
+    { id: 148, name: "Jin Kimchi 10kg", cat: "SAUCE", spec: "10kg Commercial Tub", price: null, img: "images/jin-kimchi-10kg.png" },
 
     // --- NON-FOOD & EQUIPMENT ---
     { id: 149, name: "Safe Butane", cat: "NONFOOD", spec: "28 Cans / Case", price: null, img: "images/Safe Butane.jpg" },
     { id: 150, name: "Ssen Butane 220g", cat: "NONFOOD", spec: "28 Cans / Case", price: null, img: "images/Ssen Butane 220g.jpg" },
- { id: 151, name: "Max Safe Butane", cat: "NONFOOD", spec: "28 Cans / Case", price: null, img: "images/max-safe-butane.webp" },
-   { id: 152, name: "EZ Cooking Machine", cat: "NONFOOD", spec: "Commercial Unit", price: null, isReservation: true, img: "images/ez-cooking-machine.webp" },
+    { id: 151, name: "Max Safe Butane", cat: "NONFOOD", spec: "28 Cans / Case", price: null, img: "images/max-safe-butane.webp" },
+    { id: 152, name: "EZ Cooking Machine", cat: "NONFOOD", spec: "Commercial Unit", price: null, isReservation: true, img: "images/ez-cooking-machine.webp" },
 ];
 
 // App State
@@ -193,6 +193,7 @@ let currentCategory = 'ALL';
 document.addEventListener('DOMContentLoaded', () => {
     renderProducts();
     updateCartUI();
+    initPortalAuth();
 });
 
 // Render Product Grid
@@ -277,8 +278,11 @@ function setCategory(cat) {
         btn.classList.remove('bg-brand-black', 'text-brand-gold', 'border-brand-gold');
         btn.classList.add('bg-brand-darkCard', 'text-gray-200', 'border-brand-gold/30');
     });
-    if (event && event.target) {
-        event.target.classList.add('bg-brand-black', 'text-brand-gold', 'border-brand-gold');
+    if (typeof event !== 'undefined' && event && event.target) {
+        const clickedBtn = event.target.closest('.cat-btn');
+        if (clickedBtn) {
+            clickedBtn.classList.add('bg-brand-black', 'text-brand-gold', 'border-brand-gold');
+        }
     }
     renderProducts();
 }
@@ -475,6 +479,7 @@ function quickCopyCartToMessenger(openMessenger = false) {
         alert("Order List copied to clipboard! Pwede niyo na itong i-paste sa Messenger o Viber.");
     }
 }
+
 function copyReceipt() {
     const copyText = document.getElementById("receiptText");
     if (copyText) {
@@ -529,7 +534,6 @@ document.addEventListener('keydown', function(event) {
 // ============================================================
 
 const customProductDescriptions = {
-    // --- SNACKS & PEPERO (ID 1 - 13) ---
     1: {
         overview: "Crisp Korean biscuit sticks generously dipped in rich, smooth milk chocolate. Lotte's flagship classic snack and a guaranteed fast-mover on retail shelves.",
         bullets: ["South Korea's #1 iconic chocolate biscuit stick", "47g value pack ideal for convenience stores & groceries", "High impulse-buy appeal and strong repeat orders"]
@@ -582,8 +586,6 @@ const customProductDescriptions = {
         overview: "Bite-sized, smooth Korean milk chocolates molded with alphabet letters—creamy, sweet, and fun for kids and chocolate lovers.",
         bullets: ["Creamy, melt-in-your-mouth Korean milk chocolate", "Resealable/shareable pack great for kids & snacking", "High-demand confectionery item for retail stores"]
     },
-
-    // --- RAMEN & NOODLES (ID 14 - 27) ---
     14: {
         overview: "Korea's beloved savory beef-broth ramyun with chewy wheat noodles and a gentle, family-friendly level of warmth.",
         bullets: ["Mild, rich savory broth suitable for all ages", "Thick, chewy noodles that hold texture well", "Core Korean noodle staple with high repeat orders"]
@@ -640,8 +642,6 @@ const customProductDescriptions = {
         overview: "Commercial 10kg bulk pack of JINPUM Korean glass noodles—elastic, smooth, and ideal for Japchae, dumplings, and stews.",
         bullets: ["Manageable 10kg bulk sack for kitchens & food stalls", "Clean, translucent finish with superior chewiness", "Reliable wholesale supply for foodservice operators"]
     },
-
-    // --- CANNED & MEAT (ID 28 - 34) ---
     28: {
         overview: "Premium Korean pork luncheon meat known for its tender, juicy bite and savory seasoning—perfect for frying, kimbap, and budae-jjigae.",
         bullets: ["Rich pork flavor with firm yet juicy sliceability", "Top choice for Korean restaurants & home breakfast", "Long shelf life canned format for easy storage"]
@@ -670,8 +670,6 @@ const customProductDescriptions = {
         overview: "Hearty Korean pork luncheon meat crafted for rich, meaty flavor and golden-crisp edges when pan-seared.",
         bullets: ["Rich pork aroma and firm, satisfying bite", "24 cans/case commercial wholesale carton", "High repeat orders from retail & foodservice buyers"]
     },
-
-    // --- SEAWEEDS & KIM (ID 35 - 59) ---
     35: {
         overview: "Crispy roasted Korean seasoned seaweed in convenient 3-pack retail bundles (24 bundles per case)—light, savory, and addictive.",
         bullets: ["3-pack retail bundle format easy to display & sell", "Crisp, lightly salted Korean laver for snacks or rice", "Fast-turning healthy snack SKU"]
@@ -772,8 +770,6 @@ const customProductDescriptions = {
         overview: "Large 16-pack value bundle of Sigolkim Sesame Oil roasted seaweed (12 bundles per case) for families, resellers, and food stalls.",
         bullets: ["16-pack mega bundle with rich sesame oil roast", "12 bundles/case wholesale carton", "Excellent value-per-pack wholesale option"]
     },
-
-    // --- BEVERAGES & MILK (ID 60 - 94) ---
     60: {
         overview: "Korea's iconic sweet, creamy banana-flavored milk drink in 200ml packs—an absolute must-have bestseller in every Korean store.",
         bullets: ["#1 most recognizable Korean beverage worldwide", "24 x 200ml wholesale case ready for chillers", "Guaranteed foot-traffic magnet & fast seller"]
@@ -914,8 +910,6 @@ const customProductDescriptions = {
         overview: "Rich, chocolate-infused Korean canned mocha coffee in a convenient 175ml can—sweet, smooth, and satisfying chilled or warm.",
         bullets: ["Chocolatey mocha twist on Korea's classic canned coffee", "30 x 175ml cans per wholesale case", "Available for advance reservation / pre-order"]
     },
-
-    // --- MAXIM COFFEE (ID 95 - 102) ---
     95: {
         overview: "Korea's #1 instant coffee mix in a handy 20-stick retail box—perfectly balanced roast coffee, rich creamer, and golden sugar.",
         bullets: ["South Korea's #1 bestselling instant coffee mix", "Compact 20-stick box ideal for groceries & trial buyers", "20 boxes/case wholesale carton"]
@@ -948,8 +942,6 @@ const customProductDescriptions = {
         overview: "100-stick value box crafted with 100% premium Arabica coffee beans for a cleaner, more aromatic, cafe-style instant cup.",
         bullets: ["100% Arabica bean blend for refined coffee aroma", "100-stick value box (8 boxes/case)", "Strong appeal to specialty coffee enthusiasts"]
     },
-
-    // --- SOJU & ALCOHOL (ID 103 - 113) ---
     103: {
         overview: "The world's #1 selling spirit—classic JINRO Soju in 360ml green bottles, known for its clean, crisp, and smooth finish.",
         bullets: ["Global #1 best-selling Korean soju brand", "20 x 360ml bottles per wholesale case", "Core beverage requirement for K-BBQ & restaurants"]
@@ -994,8 +986,6 @@ const customProductDescriptions = {
         overview: "Sweet-tart JINRO Plum Soju (13% ABV)—infused with fragrant Korean green plum (maesil) for a smooth, fruity finish.",
         bullets: ["Authentic Korean green plum flavor profile", "20 x 360ml bottles per wholesale case", "Completes the full JINRO fruit soju collection"]
     },
-
-    // --- SAUCES & PANTRY (ID 114 - 148) ---
     114: {
         overview: "Chewy, cylinder-shaped Korean rice cakes (garaetteok) in a 1kg pack—soft, bouncy, and ready for spicy tteokbokki or K-BBQ skewers.",
         bullets: ["1kg pack (10 packs/case) for restaurants & food stalls", "Chewy, non-mushy texture holds up in simmering sauces", "Core menu staple for Korean street-food sellers"]
@@ -1136,8 +1126,6 @@ const customProductDescriptions = {
         overview: "Commercial 10kg tub of authentic fermented Jin Kimchi—crisp napa cabbage seasoned with rich Korean chili, garlic, and savory umami.",
         bullets: ["10kg commercial foodservice tub for K-BBQ & restaurants", "Crisp, tangy, well-fermented flavor ready to serve", "High-demand staple for side dishes, stews & fried rice"]
     },
-
-    // --- NON-FOOD & EQUIPMENT (ID 149 - 152) ---
     149: {
         overview: "High-purity Korean portable butane gas canisters (28 cans per case) engineered for safe, steady flame output in K-BBQ tabletop stoves.",
         bullets: ["28 cans/case standard wholesale carton", "Clean-burning fuel for tabletop grills & hotpots", "Essential consumable for K-BBQ restaurants & caterers"]
@@ -1199,4 +1187,174 @@ function openDescModal(id) {
 function closeDescModal() {
     const modal = document.getElementById('productDescModal');
     if (modal) modal.classList.add('hidden');
+}
+
+// ============================================================
+// ADMIN & CLIENT PORTAL AUTH GATE + STICKMAN BOX INTRO
+// ============================================================
+
+const PORTAL_ACCOUNTS = [
+    { email: 'producthub88', password: 'wholesale88', role: 'ADMIN', label: 'ADMIN' },
+    { email: 'client88', password: 'wholesale88', role: 'CLIENT', label: 'CLIENT' }
+];
+
+let introTimer = null;
+
+function initPortalAuth() {
+    const savedSession = sessionStorage.getItem('product_hub_portal_session');
+    if (savedSession) {
+        try {
+            const session = JSON.parse(savedSession);
+            if (session && session.role) {
+                unlockPortalCatalog(session);
+                return;
+            }
+        } catch (e) {
+            sessionStorage.removeItem('product_hub_portal_session');
+        }
+    }
+    lockPortalCatalog(true);
+}
+
+function lockPortalCatalog(playIntro = true) {
+    const gate = document.getElementById('authGateOverlay');
+    const app = document.getElementById('protectedCatalogApp');
+    if (app) app.classList.add('hidden');
+    if (gate) gate.classList.remove('hidden');
+
+    if (playIntro) {
+        startStickmanIntro();
+    } else {
+        showLoginCardStage();
+    }
+}
+
+function startStickmanIntro() {
+    const introStage = document.getElementById('stickmanIntroStage');
+    const loginStage = document.getElementById('loginCardStage');
+    const svg = document.getElementById('stickmanBoxSvg');
+
+    if (loginStage) {
+        loginStage.classList.add('hidden');
+        loginStage.classList.remove('login-card-enter');
+    }
+    if (introStage) introStage.classList.remove('hidden');
+
+    if (svg) {
+        const clone = svg.cloneNode(true);
+        svg.parentNode.replaceChild(clone, svg);
+    }
+
+    if (introTimer) clearTimeout(introTimer);
+    introTimer = setTimeout(() => {
+        showLoginCardStage();
+    }, 2350);
+}
+
+function skipIntroAnimation() {
+    if (introTimer) clearTimeout(introTimer);
+    showLoginCardStage();
+}
+
+function replayStickmanIntro() {
+    const errBox = document.getElementById('loginErrorBox');
+    if (errBox) errBox.classList.add('hidden');
+    startStickmanIntro();
+}
+
+function showLoginCardStage() {
+    const introStage = document.getElementById('stickmanIntroStage');
+    const loginStage = document.getElementById('loginCardStage');
+    if (introStage) introStage.classList.add('hidden');
+    if (loginStage) {
+        loginStage.classList.remove('hidden');
+        loginStage.classList.add('login-card-enter');
+    }
+    const emailInput = document.getElementById('loginEmailInput');
+    if (emailInput) emailInput.focus();
+}
+
+function toggleLoginPassword() {
+    const pwdInput = document.getElementById('loginPasswordInput');
+    const eyeIcon = document.getElementById('loginEyeIcon');
+    if (!pwdInput || !eyeIcon) return;
+
+    if (pwdInput.type === 'password') {
+        pwdInput.type = 'text';
+        eyeIcon.classList.remove('fa-eye');
+        eyeIcon.classList.add('fa-eye-slash');
+    } else {
+        pwdInput.type = 'password';
+        eyeIcon.classList.remove('fa-eye-slash');
+        eyeIcon.classList.add('fa-eye');
+    }
+}
+
+function handlePortalLogin(e) {
+    e.preventDefault();
+
+    const rawEmail = (document.getElementById('loginEmailInput')?.value || '').trim().toLowerCase();
+    const rawPassword = document.getElementById('loginPasswordInput')?.value || '';
+    const errBox = document.getElementById('loginErrorBox');
+    const loginCard = document.getElementById('loginCardStage');
+
+    const matched = PORTAL_ACCOUNTS.find(
+        acc => acc.email === rawEmail && acc.password === rawPassword
+    );
+
+    if (!matched) {
+        if (errBox) errBox.classList.remove('hidden');
+        if (loginCard) {
+            loginCard.classList.remove('login-shake');
+            void loginCard.offsetWidth;
+            loginCard.classList.add('login-shake');
+        }
+        return;
+    }
+
+    if (errBox) errBox.classList.add('hidden');
+    const sessionData = {
+        role: matched.role,
+        label: matched.label,
+        loggedInAt: new Date().toISOString()
+    };
+    sessionStorage.setItem('product_hub_portal_session', JSON.stringify(sessionData));
+    unlockPortalCatalog(sessionData);
+}
+
+function unlockPortalCatalog(session) {
+    const gate = document.getElementById('authGateOverlay');
+    const app = document.getElementById('protectedCatalogApp');
+    const roleLabel = document.getElementById('userRoleLabel');
+    const roleBadge = document.getElementById('userRoleBadge');
+
+    if (roleLabel) roleLabel.textContent = session.label;
+    if (roleBadge) {
+        if (session.role === 'ADMIN') {
+            roleBadge.className = 'bg-brand-gold text-brand-black border border-brand-gold px-3 py-2 rounded-xl text-[11px] font-black uppercase tracking-wider flex items-center gap-1.5 shadow';
+        } else {
+            roleBadge.className = 'bg-brand-gold/15 text-brand-gold border border-brand-gold/50 px-3 py-2 rounded-xl text-[11px] font-black uppercase tracking-wider flex items-center gap-1.5';
+        }
+    }
+
+    if (gate) gate.classList.add('hidden');
+    if (app) app.classList.remove('hidden');
+}
+
+function handlePortalLogout() {
+    sessionStorage.removeItem('product_hub_portal_session');
+
+    const form = document.getElementById('portalLoginForm');
+    if (form) form.reset();
+
+    const pwdInput = document.getElementById('loginPasswordInput');
+    const eyeIcon = document.getElementById('loginEyeIcon');
+    if (pwdInput) pwdInput.type = 'password';
+    if (eyeIcon) {
+        eyeIcon.classList.remove('fa-eye-slash');
+        eyeIcon.classList.add('fa-eye');
+    }
+
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    lockPortalCatalog(true);
 }
