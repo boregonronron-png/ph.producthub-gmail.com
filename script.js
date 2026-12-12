@@ -455,7 +455,6 @@ function processOrder(e) {
     closeCheckoutModal();
     document.getElementById('receiptModal').classList.remove('hidden');
 }
-
 // Quick Copy Order List directly from Cart Drawer
 function quickCopyCartToMessenger(openMessenger = false) {
     const itemIds = Object.keys(cart);
