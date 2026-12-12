@@ -446,6 +446,11 @@ function processOrder(e) {
     receipt += `\nTotal: ${totalCases} ${totalCases === 1 ? 'Case' : 'Cases'}\n`;
     receipt += `📌 Sent via Product Hub B2B Portal`;
 
+    // Awtomatikong i-clear ang cart pagkatapos mabuo ang receipt
+    cart = {};
+    saveCart();
+    updateCartUI();
+
     document.getElementById('receiptText').value = receipt;
     closeCheckoutModal();
     document.getElementById('receiptModal').classList.remove('hidden');
