@@ -380,7 +380,7 @@ function updateCartUI() {
                 </div>
                 <div class="flex items-center gap-2">
                     <button onclick="changeQty(${id}, -1)" class="w-6 h-6 rounded bg-gray-800 text-brand-gold font-bold flex items-center justify-center hover:bg-brand-gold hover:text-black text-xs">-</button>
-                    <span class="text-xs font-bold text-white px-1">${qty}</span>
+                   <input type="number" min="0" value="${qty}" onchange="setQty(${id}, this.value)" class="w-12 text-center bg-transparent text-xs font-bold text-white border border-gray-700 rounded py-0.5 focus:outline-none focus:border-brand-gold" />
                     <button onclick="changeQty(${id}, 1)" class="w-6 h-6 rounded bg-gray-800 text-brand-gold font-bold flex items-center justify-center hover:bg-brand-gold hover:text-black text-xs">+</button>
                 </div>
             `;
