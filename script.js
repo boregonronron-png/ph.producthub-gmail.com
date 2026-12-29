@@ -323,6 +323,16 @@ function changeQty(id, delta) {
     saveCart();
     updateCartUI();
 }
+function setQty(id, value) {
+    const num = parseInt(value, 10);
+    if (isNaN(num) || num <= 0) {
+        delete cart[id];
+    } else {
+        cart[id] = num;
+    }
+    saveCart();
+    updateCartUI();
+}
 
 function saveCart() {
     localStorage.setItem('product_hub_cart', JSON.stringify(cart));
