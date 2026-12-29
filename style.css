@@ -205,3 +205,15 @@ input[type="number"] {
   -moz-appearance: textfield;
   appearance: textfield;
 }
+/* Dagdag na clearance sa ilalim ng cart drawer */
+#cartDrawer,
+.cart-drawer {
+  padding-bottom: 84px;
+}
+
+/* Itago o i-adjust ang Chat Sales button kapag bukas ang cart drawer */
+body.cart-open #chatSalesBtn,
+body.cart-open .chat-sales-btn,
+body.cart-open [data-chat-sales] {
+  display: none;
+}
